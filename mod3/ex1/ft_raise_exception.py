@@ -1,22 +1,21 @@
-def input_temperature(temp_str : str) -> int:
-    
-    return int(temp_str)
+def input_temperature(temp_str: str) -> int:
+    temp = int(temp_str)
+    if temp < 0:
+        raise ValueError(f"{temp}°C is too cold for plants (min 0°C)\n")
+    elif temp > 40:
+        raise ValueError(f"{temp}°C is too hot for plants (max 40°C)\n")
+
+    return temp
 
 
 def test_temperature() -> None:
     print("=== Garden Temperature Checker ===\n")
-    for vall in ("25","abc"):
+    for vall in ("25", "abc", "100", "-50"):
         print(f"Input data is '{vall}'")
         try:
             temp = input_temperature(vall)
-            if temp < 0:
-                print("Caught input_temperature error:" 
-                      "-50°C is too cold for plants (min 0°C)")
-            elif temp > 40:
-                 print("Caught input_temperature error:"
-                       " 100°C is too hot for plants (max 40°C)")
         except ValueError as error:
-            print(f"Caught input_temperature error :{error}\n")
+            print(f"Caught input_temperature error: {error}\n")
         else:
             print(f"Temperature is now {temp}°C\n")
 
@@ -24,4 +23,4 @@ def test_temperature() -> None:
 
 
 if __name__ == "__main__":
-        test_temperature()
+    test_temperature()
