@@ -23,7 +23,7 @@ class Plant:
 
 def main() -> None:
     print("=== Garden Plant Growth ===")
-    plant_1: Plant = Plant("maticha", 25.0, 1)
+    plant_1: Plant = Plant("Rose", 25.0, 30)
     initial_height: float = plant_1.height
     plant_1.show()
 

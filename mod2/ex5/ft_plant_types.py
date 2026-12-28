@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-
+#Inheritance
 class Plant:
     _name: str
     _height: float
@@ -62,7 +62,7 @@ class Flower(Plant):
     def bloom(self) -> None:
         self.bloomed = True
 
-    def show(self) -> None:
+    def show(self) -> None:#Overriding
         super().show()
         self.is_bloom()
         print("Color:", self.color)

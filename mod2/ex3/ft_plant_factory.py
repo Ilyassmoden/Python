@@ -13,13 +13,13 @@ class Plant:
 
     def show(self) -> None:
         print(f"Created: {self.name}: {self.height:.1f}cm, "
-              f"{self.age} Days old")
+              f"{self.age} days old")
 
 
 def main() -> None:
-    list_name: list[str] = ["Rose", "Dak", "Cactus", "Sunflower", "Fern"]
+    list_name: list[str] = ["Rose", "Oak", "Cactus", "Sunflower", "Fern"]
     list_height: list[float] = [25.0, 200.0, 5.0, 80.0, 15.0]
-    list_age: list[int] = [20, 256, 90, 45, 120]
+    list_age: list[int] = [30, 356, 90, 45, 120]
     print("=== Plant Factory Output === ")
 
     i: int

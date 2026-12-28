@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 
-
+#Encapsulation
 class Plant:
     _name: str
     _height: float
-    _age: int
+    _age: int #Protected
 
     def __init__(self, name: str, height: float, age: int) -> None:
         self._name = name
@@ -29,11 +29,11 @@ class Plant:
 
     def set_age(self, num: int) -> None:
         if num < 0:
-            print(f"{self._name}: Error, Age can't be negative")
-            print("Age update rejected")
+            print(f"{self._name}: Error, age can't be negative")
+            print("Age update rejected\n")
         else:
             self._age = num
-            print(f"Age updated: {self.get_age()} Days")
+            print(f"Age updated: {self.get_age()} days\n")
 
     def get_age(self) -> int:
         return self._age
@@ -43,13 +43,14 @@ class Plant:
 
     def show(self) -> None:
         print(f"{self._name}: {self.get_height():.1f}cm, "
-              f"{self.get_age()} Days old")
+              f"{self.get_age()} days old")
 
 
 def main() -> None:
     print("=== Garden Security System ===")
 
     plant: Plant = Plant("Rose", 15.0, 10)
+    print("Plant created: ",end="")
     plant.show()
 
     plant.set_height(25.0)
@@ -57,7 +58,7 @@ def main() -> None:
 
     plant.set_height(-10.0)
     plant.set_age(-5)
-
+    print("Current state: ",end="")
     plant.show()
 
 
