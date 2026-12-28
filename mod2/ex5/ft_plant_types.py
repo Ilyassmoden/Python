@@ -62,7 +62,7 @@ class Flower(Plant):
     def bloom(self) -> None:
         self.bloomed = True
 
-    def show(self) -> None:#Overriding
+    def show(self) -> None:#Overriding 
         super().show()
         self.is_bloom()
         print("Color:", self.color)
