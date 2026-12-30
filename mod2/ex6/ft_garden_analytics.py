@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 
 class Plant:
-    class Statistical:
+    class Statistical:  # Nested class
+        _name: str
+
         def __init__(self, name: str) -> None:
             self._name: str = name
             self._count_age: int = 0
@@ -142,6 +144,7 @@ class Seed(Flower):
     def bloom(self) -> None:
         super().bloom()
         self.seed = 42
+# polymorphism
 
 
 def display_plant_stats(plant: Plant) -> None:

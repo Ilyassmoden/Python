@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 
-#Inheritance
+# Inheritance
 class Plant:
     _name: str
     _height: float
     _age: int
 
-    def __init__(self, name: str, height: float, age: int) -> None:#initialization
+    def __init__(self, name: str, height: float, age: int) -> None:
+        # initialization
         self._name = name
         self._height = 0.0
         self._age = 0
@@ -63,7 +64,7 @@ class Flower(Plant):
         self.bloomed = True
 
     def show(self) -> None:
-        super().show()#Overriding
+        super().show()  # Overriding
         print("Color:", self.color)
         self.is_bloom()
 

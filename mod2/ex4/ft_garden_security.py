@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 
-#Encapsulation
+# Encapsulation
 class Plant:
     _name: str
     _height: float
-    _age: int #Protected
+    _age: int  # Protected
 
     def __init__(self, name: str, height: float, age: int) -> None:
         self._name = name
@@ -50,7 +50,7 @@ def main() -> None:
     print("=== Garden Security System ===")
 
     plant: Plant = Plant("Rose", 15.0, 10)
-    print("Plant created: ",end="")
+    print("Plant created: ", end="")
     plant.show()
 
     plant.set_height(25.0)
@@ -58,7 +58,7 @@ def main() -> None:
 
     plant.set_height(-10.0)
     plant.set_age(-5)
-    print("Current state: ",end="")
+    print("Current state: ", end="")
     plant.show()
 
 

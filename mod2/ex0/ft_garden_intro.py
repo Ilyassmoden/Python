@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-def main() -> None: #type hint
+def main() -> None:  # type hint
     name: str = "Rose"
     height_cm: int = 25
     age_days: int = 30
@@ -10,5 +10,5 @@ def main() -> None: #type hint
     print("\n=== End of Program ===")
 
 
-if __name__ == "__main__": #directly_variable
+if __name__ == "__main__":  # directly_variable
     main()

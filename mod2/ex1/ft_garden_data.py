@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 
-
 class Plant:
-    name: str #Attributes
+    name: str  # Attributes
     height: float
     age: int
 
-    def __init__(self, name: str, height: float, age: int) -> None:#construction
+    def __init__(self, name: str, height: float, age: int) -> None:
+        # construction
         self.name = name
         self.height = height
         self.age = age
@@ -21,7 +21,8 @@ def main() -> None:
     list_age: list[int] = [30, 45, 120]
     print("=== Garden Plant registry === ")
 
-    rose: Plant = Plant(list_name[0], list_height[0], list_age[0])#Instantiation
+    rose: Plant = Plant(list_name[0], list_height[0], list_age[0])
+    # Instantiation
     rose.show()
     sunflower: Plant = Plant(list_name[1], list_height[1], list_age[1])
     sunflower.show()
