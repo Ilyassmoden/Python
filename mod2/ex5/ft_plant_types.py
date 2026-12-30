@@ -6,7 +6,7 @@ class Plant:
     _height: float
     _age: int
 
-    def __init__(self, name: str, height: float, age: int) -> None:
+    def __init__(self, name: str, height: float, age: int) -> None:#initialization
         self._name = name
         self._height = 0.0
         self._age = 0
@@ -41,7 +41,7 @@ class Plant:
 
     def show(self) -> None:
         print(f"{self._name}: {self.get_height():.1f}cm, "
-              f"{self.get_age()} Days old")
+              f"{self.get_age()} days old")
 
     def grow(self) -> None:
         self._height += 2.1
@@ -62,11 +62,10 @@ class Flower(Plant):
     def bloom(self) -> None:
         self.bloomed = True
 
-    def show(self) -> None:#Overriding 
-        super().show()
-        self.is_bloom()
+    def show(self) -> None:
+        super().show()#Overriding
         print("Color:", self.color)
-
+        self.is_bloom()
 
     def is_bloom(self) -> None:
         if self.bloomed is False:

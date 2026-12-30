@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 
-
 class Plant:
     class Statistical:
         def __init__(self, name: str) -> None:
@@ -67,7 +66,7 @@ class Plant:
         self._stats.show()
 
     def grow(self) -> None:
-        self._height += 2.1
+        self._height += 8
         self._stats.grow()
 
     def age(self) -> None:
@@ -99,8 +98,8 @@ class Flower(Plant):
 
     def show(self) -> None:
         super().show()
-        self.is_bloom()
         print("Color:", self.color)
+        self.is_bloom()
 
     def is_bloom(self) -> None:
         if self.bloomed is False:
@@ -128,7 +127,7 @@ class Tree(Plant):
 
     def view_detail(self) -> None:
         super().view_detail()
-        print(f"Shade {self.shade}")
+        print(f"{self.shade} Shade")
 
 
 class Seed(Flower):
@@ -136,10 +135,9 @@ class Seed(Flower):
         super().__init__(name, height, age, color)
         self.seed: int = 0
 
-
     def show(self) -> None:
         super().show()
-        print("Seeds", self.seed)
+        print("Seeds:", self.seed)
 
     def bloom(self) -> None:
         super().bloom()
