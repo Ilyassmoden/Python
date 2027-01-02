@@ -7,7 +7,7 @@ def main() -> None:
     for ar in sys.argv[1:]:
         try:
             temp = int(ar)
-        except Exception:
+        except ValueError:
             print(f"Invalid parameter: '{ar}'")
         else:
             Score_processed.append(temp)
